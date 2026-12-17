@@ -1,0 +1,11 @@
+1) Oluşturuldu -> Ürün: Kalem | Fiyat: 10 TL | Stok: 20
+2) 3 adet satıldı. Satış tutarı: 30 TL, kalan stok: 17
+3) 5 adet stok eklendi. Güncel stok: 22
+4) Hata yakalandı: Yetersiz stok: 30 adet istendi, stokta 22 adet var.
+   Başarısız satıştan sonra stok: 22
+5) Negatif fiyat -> Hata yakalandı: Fiyat pozitif ve sonlu bir sayı olmalıdır.
+5) Negatif stok -> Hata yakalandı: Stok sıfır veya daha büyük bir tam sayı olmalıdır.
+5) 0 adet satış -> Hata yakalandı: Satış adedi pozitif bir tam sayı olmalıdır.
+   Stok doğrudan atanamaz: Cannot set property stok of #<Urun> which has only a getter
+   Bağımsızlık -> Kalem stok: 22, Silgi stok: 40
+6) Son durum -> Ürün: Kalem | Fiyat: 10 TL | Stok: 22

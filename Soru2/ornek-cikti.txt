@@ -1,0 +1,8 @@
+Çalışan: Ali | Maaş: 30000 TL
+Çalışan: Ayşe | Maaş: 16000 TL
+Toplam maaş: 46000 TL
+
+--- Ek testler ---
+0 saat çalışan -> Çalışan: Veli | Maaş: 0 TL
+Negatif saat -> Hata yakalandı: Çalışılan saat negatif olmayan ve sonlu bir sayı olmalıdır.
+Boş ad -> Hata yakalandı: Çalışan adı boş olamaz.
