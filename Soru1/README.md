@@ -10,4 +10,9 @@ Program bu klasörde `node index.js` komutuyla çalıştırılır. Testler, 3 ad
 
 ## Yapay Zekâ Desteği Beyanı
 
-Bu ödevin hazırlanmasında yapay zekâ aracından (Claude) destek alınmıştır: [BURAYA YAZILACAK – örn. kodun taslağının oluşturulması, açıklamaların hazırlanması]. Kodun tamamını inceledim, çalıştırdım ve açıklayabilecek durumdayım. Yapay zekâ dışında kullandığım kaynaklar: [VARSA YAZILACAK, yoksa "yoktur"].
+Bu ödevin hazırlanmasında yapay zekâ kullanılmıştır.
+
+- **Kullanılan araç:** Claude (Anthropic), Claude Code uygulaması üzerinden.
+- **Sağlanan destek:** `Urun.js` ve `index.js` kodlarının yazılması, bu README'nin ve `ornek-cikti.txt` dosyasının hazırlanması. Yapay zekâ, `index.js` dosyasını çalıştırarak çıktıyı da üretmiştir.
+- **Öğrencinin katkısı:** [ÖĞRENCİ KENDİ KATKISINI YAZACAK – örn. kodu inceleme, değiştirme, test etme]
+- **Kullanılan diğer araç ve kaynaklar:** [VARSA YAZILACAK – örn. başka bir yapay zekâ aracı, kitap, ders notu, web sitesi; yoksa "yoktur"]
