@@ -1,8 +1,8 @@
 # Soru 1 – Ürün ve Stok Yönetimi
 
-**Öğrenci Adı Soyadı:** [BURAYA YAZILACAK]
-**Öğrenci Numarası:** [BURAYA YAZILACAK]
-**Teslim Tarihi:** [BURAYA YAZILACAK]
+**Öğrenci Adı Soyadı:** Elif Pınar
+**Öğrenci Numarası:** 25580121
+**Teslim Tarihi:** 17.12.2026
 
 ## Açıklama
 
